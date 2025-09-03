@@ -51,7 +51,7 @@ def main():
         model_name,
         torch_dtype=torch_dtype,
         device_map=None,            # important: let DDP handle device placement
-        attn_implementation="eager" # keep it simple/compatible
+        low_cpu_mem_usage=True
     )
     model.gradient_checkpointing_enable()
 
